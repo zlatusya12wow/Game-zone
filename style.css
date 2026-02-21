@@ -1,0 +1,23 @@
+.menu
+{
+    font-weight: bold;
+}
+
+p
+{
+color: green;
+font-weight: bolder;
+font-size: 70;
+}
+body
+{
+    background-color: bisque;
+}
+#super
+{
+    font-weight: bold;
+}
+.strange
+{
+    font-weight: bolder;
+}
